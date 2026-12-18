@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TalentTrees>
+  <Override>
+    <TalentTree jobidentifier="assistant">
+      <SubTree identifier="assistant_primary" nameidentifier="talenttree.primary" type="primary">
+        <TalentOptions requiredtalents="2" maxchosentalents="6">
+          <TalentOption identifier="playingcatchup"/>
+          <TalentOption identifier="mailman"/>
+          <TalentOption identifier="skedaddle"/>
+          <TalentOption identifier="crewlayabout"/>
+          <TalentOption identifier="starterquest"/>
+          <TalentOption identifier="mule"/>
+        </TalentOptions>
+        <TalentOptions requiredtalents="2" maxchosentalents="6">
+          <TalentOption identifier="revengesquad"/>
+          <TalentOption identifier="inspiringtunes"/>
+          <TalentOption identifier="bagitup"/>
+          <TalentOption identifier="peerlearning"/>
+          <TalentOption identifier="indenturedservitude"/>
+          <TalentOption identifier="jengamaster"/>
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="grayshirt" type="specialization" requires="assistant_primary" blocks="apprentice,clown">
+        <TalentOptions>
+          <TalentOption identifier="thewaitinglist"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="nonthreatening"/>
+          <TalentOption identifier="tastytarget"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="insurancepolicy"/>
+          <TalentOption identifier="anappleaday"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="thefriendswemade"/>
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="apprentice" type="specialization" requires="assistant_primary" blocks="grayshirt,clown">
+        <TalentOptions>
+          <ShowCaseTalent identifier="apprenticeship">
+            <TalentOption identifier="apprenticeship_captain"/>
+            <TalentOption identifier="apprenticeship_doctor"/>
+            <TalentOption identifier="apprenticeship_security"/>
+            <TalentOption identifier="apprenticeship_mechanic"/>
+            <TalentOption identifier="apprenticeship_engineer"/>
+          </ShowCaseTalent>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="logisticssystems"/>
+          <TalentOption identifier="journeyman"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="loyalassistant"/>
+          <TalentOption identifier="disloyalscum"/>
+        </TalentOptions>
+        <TalentOptions>
+          <ShowCaseTalent identifier="graduationchoice">
+            <!-- Vanilla's talent stays in the row so characters who took it before this mod keep it counted (no refunded
+                 point; the row and the Apprentice tree stay finished). With the C#, only its owners see it and nobody can pick it. -->
+            <TalentOption identifier="graduationceremony"/>
+            <TalentOption identifier="graduation_captain_1"/>
+            <TalentOption identifier="graduation_captain_2"/>
+            <TalentOption identifier="graduation_captain_3"/>
+            <TalentOption identifier="graduation_medicaldoctor_1"/>
+            <TalentOption identifier="graduation_medicaldoctor_2"/>
+            <TalentOption identifier="graduation_medicaldoctor_3"/>
+            <TalentOption identifier="graduation_securityofficer_1"/>
+            <TalentOption identifier="graduation_securityofficer_2"/>
+            <TalentOption identifier="graduation_securityofficer_3"/>
+            <TalentOption identifier="graduation_mechanic_1"/>
+            <TalentOption identifier="graduation_mechanic_2"/>
+            <TalentOption identifier="graduation_mechanic_3"/>
+            <TalentOption identifier="graduation_engineer_1"/>
+            <TalentOption identifier="graduation_engineer_2"/>
+            <TalentOption identifier="graduation_engineer_3"/>
+          </ShowCaseTalent>
+        </TalentOptions>
+      </SubTree>
+      <SubTree identifier="clown" type="specialization" requires="assistant_primary" blocks="grayshirt,apprentice">
+        <TalentOptions>
+          <TalentOption identifier="enrollintoclowncollege"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="waterprankster"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="psychoclown"/>
+          <TalentOption identifier="chonkyhonks"/>
+        </TalentOptions>
+        <TalentOptions>
+          <TalentOption identifier="truepotential"/>
+        </TalentOptions>
+      </SubTree>
+    </TalentTree>
+  </Override>
+</TalentTrees>

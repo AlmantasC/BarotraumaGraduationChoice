@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Graduation Choice" modversion="1.0.0" corepackage="false" gameversion="1.15.40.0">
+  <TalentTrees file="%ModDir%/Talents/TalentTrees.xml" />
+  <Talents file="%ModDir%/Talents/Talents.xml" />
+  <Text file="%ModDir%/Texts/English.xml" />
+</contentpackage>

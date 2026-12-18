@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <talentname.graduationchoice>Graduation Ceremony</talentname.graduationchoice>
+  <talentdescription.graduationchoice>Choose which ‖color:gui.orange‖specialization tree‖end‖ of your apprenticeship job you graduate into, and get all of its talents.</talentdescription.graduationchoice>
+  <talentname.graduation_captain_1>Graduation: Gunslinger</talentname.graduation_captain_1>
+  <talentdescription.graduation_captain_1>Get all talents from the Captain's ‖color:gui.orange‖Gunslinger‖end‖ specialization tree.</talentdescription.graduation_captain_1>
+  <talentname.graduation_captain_2>Graduation: Skipper</talentname.graduation_captain_2>
+  <talentdescription.graduation_captain_2>Get all talents from the Captain's ‖color:gui.orange‖Skipper‖end‖ specialization tree.</talentdescription.graduation_captain_2>
+  <talentname.graduation_captain_3>Graduation: Politician</talentname.graduation_captain_3>
+  <talentdescription.graduation_captain_3>Get all talents from the Captain's ‖color:gui.orange‖Politician‖end‖ specialization tree.</talentdescription.graduation_captain_3>
+  <talentname.graduation_medicaldoctor_1>Graduation: Xenologist</talentname.graduation_medicaldoctor_1>
+  <talentdescription.graduation_medicaldoctor_1>Get all talents from the Medical Doctor's ‖color:gui.orange‖Xenologist‖end‖ specialization tree.</talentdescription.graduation_medicaldoctor_1>
+  <talentname.graduation_medicaldoctor_2>Graduation: Medic</talentname.graduation_medicaldoctor_2>
+  <talentdescription.graduation_medicaldoctor_2>Get all talents from the Medical Doctor's ‖color:gui.orange‖Medic‖end‖ specialization tree.</talentdescription.graduation_medicaldoctor_2>
+  <talentname.graduation_medicaldoctor_3>Graduation: Chemist</talentname.graduation_medicaldoctor_3>
+  <talentdescription.graduation_medicaldoctor_3>Get all talents from the Medical Doctor's ‖color:gui.orange‖Chemist‖end‖ specialization tree.</talentdescription.graduation_medicaldoctor_3>
+  <talentname.graduation_securityofficer_1>Graduation: Frogman</talentname.graduation_securityofficer_1>
+  <talentdescription.graduation_securityofficer_1>Get all talents from the Security Officer's ‖color:gui.orange‖Frogman‖end‖ specialization tree.</talentdescription.graduation_securityofficer_1>
+  <talentname.graduation_securityofficer_2>Graduation: Enforcer</talentname.graduation_securityofficer_2>
+  <talentdescription.graduation_securityofficer_2>Get all talents from the Security Officer's ‖color:gui.orange‖Enforcer‖end‖ specialization tree.</talentdescription.graduation_securityofficer_2>
+  <talentname.graduation_securityofficer_3>Graduation: Gunner</talentname.graduation_securityofficer_3>
+  <talentdescription.graduation_securityofficer_3>Get all talents from the Security Officer's ‖color:gui.orange‖Gunner‖end‖ specialization tree.</talentdescription.graduation_securityofficer_3>
+  <talentname.graduation_mechanic_1>Graduation: Scrapper</talentname.graduation_mechanic_1>
+  <talentdescription.graduation_mechanic_1>Get all talents from the Mechanic's ‖color:gui.orange‖Scrapper‖end‖ specialization tree.</talentdescription.graduation_mechanic_1>
+  <talentname.graduation_mechanic_2>Graduation: Machinist</talentname.graduation_mechanic_2>
+  <talentdescription.graduation_mechanic_2>Get all talents from the Mechanic's ‖color:gui.orange‖Machinist‖end‖ specialization tree.</talentdescription.graduation_mechanic_2>
+  <talentname.graduation_mechanic_3>Graduation: Brawler</talentname.graduation_mechanic_3>
+  <talentdescription.graduation_mechanic_3>Get all talents from the Mechanic's ‖color:gui.orange‖Brawler‖end‖ specialization tree.</talentdescription.graduation_mechanic_3>
+  <talentname.graduation_engineer_1>Graduation: Weapons Engineer</talentname.graduation_engineer_1>
+  <talentdescription.graduation_engineer_1>Get all talents from the Engineer's ‖color:gui.orange‖Weapons Engineer‖end‖ specialization tree.</talentdescription.graduation_engineer_1>
+  <talentname.graduation_engineer_2>Graduation: Electrician</talentname.graduation_engineer_2>
+  <talentdescription.graduation_engineer_2>Get all talents from the Engineer's ‖color:gui.orange‖Electrician‖end‖ specialization tree.</talentdescription.graduation_engineer_2>
+  <talentname.graduation_engineer_3>Graduation: Physicist</talentname.graduation_engineer_3>
+  <talentdescription.graduation_engineer_3>Get all talents from the Engineer's ‖color:gui.orange‖Physicist‖end‖ specialization tree.</talentdescription.graduation_engineer_3>
+</infotexts>

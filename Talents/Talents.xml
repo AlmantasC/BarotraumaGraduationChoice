@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Talents>
+  <!-- Shown in the tree; clicking it opens the popup. Never granted itself. -->
+  <Talent identifier="graduationchoice">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="2,5" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduationchoice"/>
+  </Talent>
+
+  <!-- One option per job tree: graduation_<job>_<tree number>. Only your apprenticeship job's three are shown and selectable;
+       the tree's talents are granted by CSharp/Shared/GraduationChoice.cs.
+       Fallback: each option also has vanilla Graduation Ceremony's random-tree ability (same once-per-character condition),
+       so without the C# (C# disabled, or a server without it) graduating works like vanilla.
+       When the C# runs, it skips that ability on these options and gives the chosen tree instead. -->
+  <Talent identifier="graduation_captain_1">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="2,4" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_captain_1"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_captain_2">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="4,1" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_captain_2"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_captain_3">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="4,4" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_captain_3"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_medicaldoctor_1">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="5,6" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_medicaldoctor_1"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_medicaldoctor_2">
+    <Icon texture="Content/UI/TalentsIcons3.png" sheetindex="7,2" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_medicaldoctor_2"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_medicaldoctor_3">
+    <Icon texture="Content/UI/TalentsIcons3.png" sheetindex="1,5" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_medicaldoctor_3"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_securityofficer_1">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="5,0" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_securityofficer_1"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_securityofficer_2">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="2,3" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_securityofficer_2"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_securityofficer_3">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="3,4" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_securityofficer_3"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_mechanic_1">
+    <Icon texture="Content/UI/TalentsIcons3.png" sheetindex="7,5" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_mechanic_1"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_mechanic_2">
+    <Icon texture="Content/UI/TalentsIcons3.png" sheetindex="3,7" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_mechanic_2"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_mechanic_3">
+    <Icon texture="Content/UI/TalentsIcons3.png" sheetindex="5,6" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_mechanic_3"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_engineer_1">
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="3,7" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_engineer_1"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_engineer_2">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="4,0" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_engineer_2"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="graduation_engineer_3">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="3,1" sheetelementsize="128,128"/>
+    <Description tag="talentdescription.graduation_engineer_3"/>
+    <Description tag="talentdescription.unlockrecipe">
+      <Replace tag="[itemname]" value="entityname.ceremonialsword" color="gui.orange"/>
+    </Description>
+    <AddedRecipe itemidentifier="ceremonialsword"/>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="graduationceremony" min="1" invert="true"/>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityUnlockApprenticeshipTalentTree/>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+</Talents>
